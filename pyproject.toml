@@ -115,7 +115,7 @@ misc = [
     "catkin_pkg",
     "lark",
     "tiktoken>=0.8.0",
-    "python-multipart==0.0.20",
+    "python-multipart==0.0.22",
     "tensorzero==2025.7.5",
 
     # Developer Specific
@@ -156,7 +156,7 @@ visualization = [
 agents = [
     "langchain==1.2.3",
     "langchain-chroma>=1,<2",
-    "langchain-core==1.2.3",
+    "langchain-core==1.2.22",
     "langchain-openai>=1,<2",
     "langchain-text-splitters>=1,<2",
     "langchain-huggingface>=1,<2",
